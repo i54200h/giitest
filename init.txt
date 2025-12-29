@@ -1,5 +1,2 @@
 init
-2nd
-8th
-7th
-9th
+10th -2~9
